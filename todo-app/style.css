@@ -1,0 +1,218 @@
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+body {
+    font-family: "Urbanist", sans-serif;
+    text-align: center;
+    background-color: #1e1e2f;
+    /* font-family: Arial, sans-serif; */
+}
+/* input {
+    padding: auto;
+    border-radius: 7px;
+    color: #1e1e2f;
+} */
+button {
+    background-color: #C026D3;
+    color: white;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #A21CAF;
+}
+ul {
+    list-style: none;
+}
+input {
+    background-color: #EDE9FE;
+    color: #1E1B4B;
+    padding: 12px;
+    border: 2px solid #A855F7;
+    border-radius: 10px;
+    outline: none;
+}
+
+input::placeholder {
+    color: #77718A;
+}
+
+input:focus {
+    border-color: #C084FC;
+}
+
+li {
+    color: white;
+    margin: 15px;
+    padding: 12px;
+}
+
+li button {
+    background-color: #DC2626;
+    color: white;
+    padding: 8px 15px;
+    margin-left: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+    color: wheat;
+}
+
+.filters {
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.filters button {
+    background-color: #9333EA;
+    color: white;
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+/* Responsive design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+input {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0;
+    }
+
+    .filters button {
+        flex: 1;
+        padding: 10px;
+    }
+
+    li {
+        margin: 10px 0;
+        overflow-wrap: anywhere;
+    }
+
+    li button {
+        margin-left: 8px;
+    }
+}
+
+.task-counter {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: white;
+    margin: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background-color: #292943;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+li span {
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #292943;
+    color: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+#taskList li span {
+    color: white;
+}
+
+#taskList li button {
+    background-color: #EC4899;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* {} */
